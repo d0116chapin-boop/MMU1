@@ -1,0 +1,21 @@
+{
+  "id": "./",
+  "name": "MeloD’s Music Universe",
+  "short_name": "MMU 2",
+  "description": "Organize songs, lyrics, recordings, credits and version history offline.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#101014",
+  "background_color": "#101014",
+  "categories": ["music", "productivity"],
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "icons/mmu-192.png", "type": "image/png", "sizes": "192x192", "purpose": "any"},
+    {"src": "icons/mmu-512.png", "type": "image/png", "sizes": "512x512", "purpose": "any"},
+    {"src": "icons/mmu-512.png", "type": "image/png", "sizes": "512x512", "purpose": "maskable"}
+  ]
+}
