@@ -1,15 +1,15 @@
 'use strict'
 // Generated with a digest for each public asset. User data never enters this cache.
 const hashes = {
-  "index.html": "68379de1d268ad1c1ea9700e88c3cc358a244dc29aeb627727a647488c073236",
-  "manifest.webmanifest": "765493e4342dba41656a930d386db22fc5a1821705ea5d8be551d76b40742b37",
+  "index.html": "c83645beba8bc96bb51c57a2689f801b057612eb6828f4d05a30a4c996c1d5bf",
+  "manifest.webmanifest": "8deb2ce06b8e5b480ae6399765a42aa1a0386ff6a4b34457c29ec54f334fef31",
   "icons/mmu-180.png": "e7a79ddccd08ce9a2801c624df1630f87e40ed1d747339c0fea9201608507efb",
   "icons/mmu-192.png": "73ef1273c99938db4f9fc9854c5643a16e7601b115faa3aaa475a072cccaf93e",
   "icons/mmu-512.png": "373ae2a4a958e5a33192e52cbfcdfacc4704fbe1ddaf5ed8f74f45bc4c008dcc"
 }
 const scope = self.registration.scope
 const prefix = 'mmu-shell:' + encodeURIComponent(scope) + ':'
-const release = prefix + '4b4577cb65909c9c4ba6a77b'
+const release = prefix + '5c7d5c947d053cc87bcd6a4b'
 const assets = new Map(Object.entries(hashes).map(([file, digest])=>[new URL(file,scope).href,digest]))
 const home = new URL('index.html',scope).href
 
