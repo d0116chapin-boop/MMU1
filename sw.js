@@ -1,7 +1,7 @@
 'use strict'
 // Generated with a digest for each public asset. User data never enters this cache.
 const hashes = {
-  "index.html": "c83645beba8bc96bb51c57a2689f801b057612eb6828f4d05a30a4c996c1d5bf",
+  "index.html": "f4ffe76478988bd2f60f52bf5c3a49592114f7a311e4109b8880fa7cca06964f",
   "manifest.webmanifest": "8deb2ce06b8e5b480ae6399765a42aa1a0386ff6a4b34457c29ec54f334fef31",
   "icons/mmu-180.png": "e7a79ddccd08ce9a2801c624df1630f87e40ed1d747339c0fea9201608507efb",
   "icons/mmu-192.png": "73ef1273c99938db4f9fc9854c5643a16e7601b115faa3aaa475a072cccaf93e",
@@ -9,7 +9,7 @@ const hashes = {
 }
 const scope = self.registration.scope
 const prefix = 'mmu-shell:' + encodeURIComponent(scope) + ':'
-const release = prefix + '5c7d5c947d053cc87bcd6a4b'
+const release = prefix + 'ad9a481d35b832951f313deb'
 const assets = new Map(Object.entries(hashes).map(([file, digest])=>[new URL(file,scope).href,digest]))
 const home = new URL('index.html',scope).href
 
@@ -40,6 +40,7 @@ self.addEventListener('fetch',event=>{
   const url=new URL(req.url)
   if(req.mode==='navigate')url.search=''
   url.hash=''
+  if(url.href===new URL('inicio.html',scope).href)url.href=home
   const key=url.href===scope?home:url.href
   if(!assets.has(key))return
   event.respondWith((async()=>{
